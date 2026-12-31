@@ -12,4 +12,5 @@ Retr0labs is my personal space for documenting experiments, technical discoverie
 
 All testing documented here is conducted in authorized environments.
 
-** Don't be a skid. Hack responsibly, and only test systems you own or have explicit permission to assess. **
+**Don't be a skid.** Only test systems you own or
+have explicit permission to assess.
