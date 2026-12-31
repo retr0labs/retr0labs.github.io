@@ -4,7 +4,7 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-## Hey, I'm Retr0.
+# **Hey, I'm Retr0.**
 
 I'm a cybersecurity enthusiast with an interest in penetration testing, vulnerability research and binary exploitation.
 
